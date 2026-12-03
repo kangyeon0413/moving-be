@@ -99,3 +99,12 @@ npm run dev
 파라미터 이름은 환경 변수 이름과 같고, 비밀 값은 `SecureString`, 나머지는 `String`으로 저장합니다. 환경 변수를 추가하는 PR은 머지 전에 dev와 prod 파라미터를 만듭니다. 운영 필수 값이 없으면 빌드 단계에서 배포가 멈추고 기존 릴리스가 유지됩니다. 값을 바꾼 뒤에는 Actions의 `Deploy`를 다시 실행합니다.
 
 `GET /api/health`는 프로세스 응답을, `GET /api/ready`는 DB 연결을 확인합니다. API 오류 응답의 `Request-ID`로 서버 로그에서 해당 요청을 찾을 수 있습니다.
+
+### 원본 
+> **이 레포는 팀 프로젝트 [fs14-team3/moving-be](https://github.com/fs14-team3/moving-be)를 포크한 개인 보관용입니다.**
+> 이슈, PR, 코드 리뷰 기록은 원본 레포에서 볼 수 있습니다.
+>
+> **내가 한 일**
+>
+> - 이사 예상 비용 API: 비용 계산 로직, 주소 좌표 변환과 이동 거리 계산, 공휴일(특일 정보 API) 조회
+> - 내가 올린 PR: [BE PR 목록](https://github.com/fs14-team3/moving-be/pulls?q=is%3Apr+author%3Akangyeon0413)
